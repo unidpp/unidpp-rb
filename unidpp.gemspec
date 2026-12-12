@@ -25,7 +25,7 @@ Gem::Specification.new do |spec|
 
   spec.required_ruby_version = ">= 3.0"
 
-  spec.add_dependency "lutaml-model", "~> 0.8"
+  spec.add_dependency "lutaml", "~> 0.12.0"
   spec.add_dependency "ed25519", "~> 1.3"
 
   spec.add_development_dependency "rake", "~> 13.0"
