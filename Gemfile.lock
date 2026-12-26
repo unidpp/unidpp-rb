@@ -3,7 +3,7 @@ PATH
   specs:
     unidpp (0.1.3)
       ed25519 (~> 1.3)
-      lutaml (~> 0.12.0)
+      lutaml (~> 0.12.48)
 
 GEM
   remote: https://rubygems.org/
@@ -53,20 +53,98 @@ GEM
     liquid (5.14.1)
       bigdecimal
       strscan (>= 3.1.1)
-    lutaml (0.12.5)
+    lutaml (0.12.48-aarch64-linux-gnu)
       base64 (>= 0.1.1)
       bigdecimal
       canon
       concurrent-ruby
       liquid (~> 5.14)
-      moxml (~> 0.6.23)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-aarch64-linux-musl)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-arm-linux-gnu)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-arm-linux-musl)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-arm64-darwin)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-x86_64-darwin)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-x86_64-linux-gnu)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-x86_64-linux-musl)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
       ostruct
       parsanol (~> 1.7)
       rubyzip (~> 3.7)
       thor (~> 1.4)
     memo_wise (1.13.0)
-    moxml (0.6.47)
+    moxml (0.6.76)
       rexml
+      yeptris
     ostruct (0.6.3)
     paint (2.3.0)
     parsanol (1.8.2.0-aarch64-linux)
@@ -168,9 +246,16 @@ CHECKSUMS
   leptris (1.9.468.0-x86_64-linux) sha256=34de247c2a1b0e16808d866620624cba58a7bc2116b2adf85b53a5b9f30edd52
   leptris (1.9.468.0-x86_64-linux-musl) sha256=f1f4db2344dab2101f8eb964a8beb32fc3907330a9cba0e8d520401dd13e0e30
   liquid (5.14.1) sha256=b75119f149a67a667593587119cd6ec19926a198ef714bd49d859768d505d42c
-  lutaml (0.12.5) sha256=40c2d754b92fbcc7f9fc7b1c6532c2ef6316260f20192d288cf7d7ec3fe5a2cf
+  lutaml (0.12.48-aarch64-linux-gnu) sha256=0654ef482becebda4beb22d8834643b58a3758fb0aae89f4aa51d9848f64a3d9
+  lutaml (0.12.48-aarch64-linux-musl) sha256=233637cca6f32a2f40e3c2a94414bdc61b3b8912b1288d839bdf74c14577e758
+  lutaml (0.12.48-arm-linux-gnu) sha256=0ecf204c3b7dae6bc96f6d613556bc929e3e300c6da9f557368a5203e64746cd
+  lutaml (0.12.48-arm-linux-musl) sha256=fa585ba4e859cbed7dae42db6942c6817c53e743dde063ffd09b3009309b681c
+  lutaml (0.12.48-arm64-darwin) sha256=ab39ac877aa37ab404a01fe255241b7554be171545cf0257b6727aff9a877a45
+  lutaml (0.12.48-x86_64-darwin) sha256=8facd188203218f7eb7d8d7afd2feb114cadfa27c4f19beb4b77be552e0b5449
+  lutaml (0.12.48-x86_64-linux-gnu) sha256=2c9bb7fbcc036e1bdf0c48c9d70b616e5bb21a00d4cd51ecdcf52ed32738f788
+  lutaml (0.12.48-x86_64-linux-musl) sha256=ff18ff7d75a8f8fe0375c11875fdb76790acada9feb99cd98f8e11b75d0b9d30
   memo_wise (1.13.0) sha256=30220c38c4cef410849bc73553c58664dc2c91c6379e4a1df22aea02358b716b
-  moxml (0.6.47) sha256=d190d47c80dc927aedc8550fc099df13569fc70b80a711db436795a4bbce64d1
+  moxml (0.6.76) sha256=fd20ccbe90989436d2caa58020c90aaef07ced966acfaf71cf4a3b50fcc253c1
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   paint (2.3.0) sha256=327d623e4038619d5bd99ae5db07973859cd78400c7f0329eea283cef8e83be5
   parsanol (1.8.2.0-aarch64-linux) sha256=6d816eab041d45a8219c789e46fe77676d4d21b5903d7f010f2cc231ff4d5ea8
